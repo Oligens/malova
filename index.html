@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#102d70"><meta name="description" content="Coordonnées officielles et itinéraire MALOVA, Turgeau, Port-au-Prince, Haïti">
+<title>MALOVA — Carte de contact</title>
+<link rel="preconnect" href="https://unpkg.com"><link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<style>
+:root{--blue:#102d70;--blue2:#1e4da4;--gold:#c9a54a;--ink:#17233d;--muted:#69758c;--paper:#fff;--line:#e7ebf2}
+*{box-sizing:border-box}body{margin:0;background:#f4f6fb;color:var(--ink);font-family:Inter,Arial,sans-serif}a{color:inherit}.top{background:linear-gradient(120deg,#0b2054,#173d8d);color:#fff;padding:18px max(22px,calc((100% - 1120px)/2));display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.18em}.brand img{width:42px;height:42px;object-fit:contain;background:white;border-radius:10px}.top small{color:#d8c28d;letter-spacing:.18em}.wrap{max-width:1120px;margin:34px auto;padding:0 20px}.hero{background:linear-gradient(135deg,#fff,#f9faff);border:1px solid #e8eaf1;border-radius:26px;padding:38px;box-shadow:0 18px 55px #102d7010}.eyebrow{color:#a7832e;letter-spacing:.22em;font-size:11px;font-weight:800}.hero h1{font-family:Georgia,serif;font-weight:500;font-size:clamp(36px,6vw,62px);margin:12px 0;color:var(--blue)}.hero p{color:var(--muted);font-size:16px;line-height:1.7;max-width:650px}.grid{display:grid;grid-template-columns:1fr 1.15fr;gap:22px;margin-top:22px}.panel{background:white;border:1px solid var(--line);border-radius:22px;padding:26px;box-shadow:0 12px 35px #152a5510}.panel h2{font-family:Georgia,serif;font-weight:500;color:var(--blue);font-size:26px;margin:0 0 20px}.contact{display:flex;gap:14px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}.contact:last-of-type{border:0}.ico{width:42px;height:42px;border-radius:13px;background:#edf2ff;color:var(--blue);display:grid;place-items:center;font-size:19px}.contact b{display:block;margin-bottom:4px}.contact a{text-decoration:none;color:var(--blue2);font-weight:700}.address{line-height:1.65;color:#4e5c75}.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}.btn{border:0;border-radius:12px;padding:13px 18px;font-weight:750;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px;cursor:pointer}.primary{background:var(--blue);color:#fff}.outline{border:1px solid #d9dfeb;background:#fff;color:var(--blue)}#map{height:360px;border-radius:16px;overflow:hidden;background:#e6ebf3}.mapnote{font-size:12px;color:var(--muted);margin-top:10px;line-height:1.5}.footer{text-align:center;color:#8791a5;font-size:12px;padding:30px}.goldline{height:2px;width:64px;background:var(--gold);margin:16px 0}.cardtools{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0}.business-card{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:26px 0}.face{min-height:280px;border-radius:20px;box-shadow:0 16px 40px #102d7020;overflow:hidden}.front{background:linear-gradient(145deg,#fff,#f6f8fc);border:1px solid #e1e5ed;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:25px}.front img{width:138px;height:138px;object-fit:contain}.secret{margin-top:20px;font-family:monospace;font-size:clamp(10px,1.2vw,13px);letter-spacing:.06em;color:#1d2a45;overflow-wrap:anywhere;text-align:center}.back{background:linear-gradient(145deg,#102d70,#173e8b);color:#fff;display:flex;align-items:center;justify-content:space-between;padding:24px;gap:12px}.backcopy{font-family:Georgia,serif;font-size:22px}.backcopy small{display:block;font:10px Arial;letter-spacing:.18em;color:#e4ce93;margin-top:9px}.qrwrap{background:#fff;border-radius:12px;padding:10px;width:132px;height:132px;display:grid;place-items:center}.qrwrap img{max-width:100%}.muted{font-size:12px;color:#dce5fb;margin-top:12px;line-height:1.5}
+@media(max-width:760px){.grid,.business-card{grid-template-columns:1fr}.hero{padding:26px}.wrap{margin:20px auto}.back{min-height:250px}}
+@media print{body{background:#fff}.top,.hero,.grid,.footer,.cardtools,.cardintro{display:none!important}.wrap{max-width:none;margin:0;padding:0}.business-card{margin:0;gap:5mm;grid-template-columns:1fr 1fr}.face{height:54mm;min-height:54mm;border-radius:3mm;box-shadow:none;break-inside:avoid}.front img{width:30mm;height:30mm}.secret{font-size:8pt}.back{padding:5mm}.backcopy{font-size:15pt}.qrwrap{width:27mm;height:27mm;padding:2mm}.muted{font-size:6pt}}
+</style>
+</head>
+<body>
+<header class="top"><div class="brand"><img src="https://raw.githubusercontent.com/Oligens/malovaonelinestore/main/public/icon-512.png" alt="Logo MALOVA"><span>MALOVA</span></div><small>CONTACT • LOCALISATION • ITINÉRAIRE</small></header>
+<main class="wrap">
+<section class="hero"><div class="eyebrow">L'ÉLÉGANCE DANS CHAQUE DÉTAIL</div><h1>Bienvenue chez MALOVA.</h1><div class="goldline"></div><p>Retrouvez nos coordonnées officielles et rejoignez-nous à Turgeau, Port-au-Prince. Scannez notre carte pour accéder rapidement à nos contacts et préparer votre itinéraire.</p></section>
+<section class="grid" id="contact">
+<div class="panel"><h2>Nos coordonnées</h2>
+<div class="contact"><div class="ico">☎</div><div><b>Téléphone 1</b><a href="tel:+50955638455">+509 55638455</a></div></div>
+<div class="contact"><div class="ico">☎</div><div><b>Téléphone 2</b><a href="tel:+50937215800">+509 37215800</a></div></div>
+<div class="contact"><div class="ico">⌖</div><div><b>Adresse</b><div class="address">1 Impasse Cazeau, Turgeau,<br>Port-au-Prince, Haïti</div></div></div>
+<div class="actions"><a class="btn primary" id="route" target="_blank" rel="noopener">↗ Obtenir l'itinéraire</a><a class="btn outline" href="https://www.google.com/maps/search/?api=1&query=1%20Impasse%20Cazeau%2C%20Turgeau%2C%20Port-au-Prince%2C%20Haiti" target="_blank" rel="noopener">Voir sur Google Maps</a></div>
+</div>
+<div class="panel"><h2>Nous trouver</h2><div id="map"></div><div class="mapnote">Vue satellite. La carte peut demander quelques secondes pour charger. L'itinéraire utilise votre position si vous autorisez la géolocalisation ; sinon, ouvrez l'itinéraire et indiquez votre point de départ.</div></div>
+</section>
+<section class="panel cardintro" style="margin-top:22px"><h2>Votre carte MALOVA</h2><p class="address">Recto avec le logo et votre code. Verso avec le QR code de cette page. Imprimez les deux faces après avoir publié le site sur son adresse définitive.</p><div class="cardtools"><button class="btn primary" onclick="window.print()">Imprimer la carte</button><button class="btn outline" id="downloadQr">Télécharger le QR code</button></div>
+<div class="business-card">
+<div class="face front"><img src="https://raw.githubusercontent.com/Oligens/malovaonelinestore/main/public/icon-512.png" alt="Logo MALOVA"><div class="secret">Mlv!eKRksfXf8fcGOnaV-jTYupnZs50I7pfga9</div></div>
+<div class="face back"><div><div class="backcopy">MALOVA<small>VOTRE DESTINATION, EN TOUTE SIMPLICITÉ</small></div><div class="muted">Scannez pour nos coordonnées<br>et votre itinéraire.</div></div><div class="qrwrap"><div id="qrcode"></div></div></div>
+</div></section>
+</main><footer class="footer">MALOVA • Port-au-Prince, Haïti</footer>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script>
+const DEST={lat:18.5327,lng:-72.3038};
+const contactUrl=location.origin+location.pathname+'#contact';
+const qr=new QRCode(document.getElementById('qrcode'),{text:contactUrl,width:112,height:112,colorDark:'#102d70',colorLight:'#ffffff',correctLevel:QRCode.CorrectLevel.H});
+document.getElementById('downloadQr').addEventListener('click',()=>{const c=document.querySelector('#qrcode canvas');const i=document.querySelector('#qrcode img');const url=c?c.toDataURL('image/png'):i?.src;if(!url)return;const a=document.createElement('a');a.href=url;a.download='MALOVA-QR-contact.png';a.click()});
+const route=document.getElementById('route');
+route.href='https://www.google.com/maps/dir/?api=1&destination='+DEST.lat+','+DEST.lng+'&travelmode=driving';
+route.addEventListener('click',e=>{if(!navigator.geolocation)return;e.preventDefault();navigator.geolocation.getCurrentPosition(p=>{location.href='https://www.google.com/maps/dir/?api=1&origin='+p.coords.latitude+','+p.coords.longitude+'&destination='+DEST.lat+','+DEST.lng+'&travelmode=driving'},()=>window.open(route.href,'_blank','noopener'),{enableHighAccuracy:true,timeout:7000,maximumAge:60000})});
+const map=L.map('map',{scrollWheelZoom:false}).setView([DEST.lat,DEST.lng],17);
+L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',{maxZoom:19,attribution:'Tiles © Esri'}).addTo(map);
+L.marker([DEST.lat,DEST.lng]).addTo(map).bindPopup('<b>MALOVA</b><br>1 Impasse Cazeau, Turgeau');
+</script>
+</body></html>
