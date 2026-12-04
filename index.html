@@ -33,13 +33,13 @@
 </main><footer class="footer">MALOVA • Port-au-Prince, Haïti</footer>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
 <script>
-const DEST={lat:18.5327,lng:-72.3038};
+let DEST=null;\nconst ADDRESS='1 Impasse Cazeau, Turgeau, Port-au-Prince, Haïti';
 const contactUrl=location.origin+location.pathname+'#contact';
 const qr=new QRCode(document.getElementById('qrcode'),{text:contactUrl,width:112,height:112,colorDark:'#102d70',colorLight:'#ffffff',correctLevel:QRCode.CorrectLevel.H});
 document.getElementById('downloadQr').addEventListener('click',()=>{const c=document.querySelector('#qrcode canvas');const i=document.querySelector('#qrcode img');const url=c?c.toDataURL('image/png'):i?.src;if(!url)return;const a=document.createElement('a');a.href=url;a.download='MALOVA-QR-contact.png';a.click()});
 const route=document.getElementById('route');
-route.href='https://www.google.com/maps/dir/?api=1&destination='+DEST.lat+','+DEST.lng+'&travelmode=driving';
-route.addEventListener('click',e=>{if(!navigator.geolocation)return;e.preventDefault();navigator.geolocation.getCurrentPosition(p=>{location.href='https://www.google.com/maps/dir/?api=1&origin='+p.coords.latitude+','+p.coords.longitude+'&destination='+DEST.lat+','+DEST.lng+'&travelmode=driving'},()=>window.open(route.href,'_blank','noopener'),{enableHighAccuracy:true,timeout:7000,maximumAge:60000})});
+route.href='https://www.google.com/maps/dir/?api=1&destination='+encodeURIComponent(ADDRESS)+'&travelmode=driving';
+route.addEventListener('click',e=>{if(!navigator.geolocation)return;e.preventDefault();navigator.geolocation.getCurrentPosition(p=>{location.href='https://www.google.com/maps/dir/?api=1&origin='+p.coords.latitude+','+p.coords.longitude+'&destination='+encodeURIComponent(ADDRESS)+'&travelmode=driving'},()=>window.open(route.href,'_blank','noopener'),{enableHighAccuracy:true,timeout:7000,maximumAge:60000})});
 const map=L.map('map',{scrollWheelZoom:false}).setView([DEST.lat,DEST.lng],17);
 L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',{maxZoom:19,attribution:'Tiles © Esri'}).addTo(map);
 L.marker([DEST.lat,DEST.lng]).addTo(map).bindPopup('<b>MALOVA</b><br>1 Impasse Cazeau, Turgeau');
